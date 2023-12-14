@@ -6,7 +6,9 @@
 
 ## Luffy (East Blue)
 
-**Monkey D. Luffy** is the captain of the Straw Hat Pirates. He ate the Gomu Gomu no Mi when he was seven years old, becoming a rubber human. His dream is to become the pirate king.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Luffy%20(East%20Blue).png" title="Luffy (East Blue)" alt="Luffy (East Blue)" width="150" /> | **Monkey D. Luffy** is the captain of the Straw Hat Pirates. He ate the Gomu Gomu no Mi when he was seven years old, becoming a rubber human. His dream is to become the pirate king. |
 
 ### Base stats:
 
@@ -53,7 +55,9 @@
 
 ## Higuma
 
-**Higuma** was a mountain bandit and head of the Higuma Bandits. He died when he was eaten whole by the Lord of the Coast.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Higuma.png" title="Higuma" alt="Higuma" width="150" /> | **Higuma** was a mountain bandit and head of the Higuma Bandits. He died when he was eaten whole by the Lord of the Coast. |
 
 ### Base stats:
 
@@ -86,7 +90,9 @@
 
 ## Mountain Bandit
 
-A **bandit** who used to work for Higuma.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Mountain%20Bandit.png" title="Mountain Bandit" alt="Mountain Bandit" width="150" /> | A **bandit** who worked for Higuma when he was alive. |
 
 ### Base stats:
 
