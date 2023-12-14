@@ -118,7 +118,9 @@
 
 ## Koby
 
-**Koby** is a former cabin boy of the Alvida Pirates. He currently works under Vice Admiral Garp alongside Helmeppo. His dream is to become a Marine admiral.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Koby.png" title="Koby" alt="Koby" width="150" /> | **Koby** is a former cabin boy of the Alvida Pirates. He currently works under Vice Admiral Garp alongside Helmeppo. His dream is to become a Marine admiral. |
 
 ### Base stats:
 
@@ -151,7 +153,9 @@
 
 ## Alvida
 
-**"Iron Mace" Alvida** is the former captain of the Alvida Pirates. She ate the Sube Sube no Mi, becoming a smooth human. She is currently a member of the Buggy Pirates.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Alvida.png" title="Alvida" alt="Alvida" width="150" /> | **"Iron Mace" Alvida** is the former captain of the Alvida Pirates. She ate the Sube Sube no Mi, becoming a smooth human. She is currently a member of the Buggy Pirates. |
 
 ### Base stats:
 
@@ -184,7 +188,9 @@
 
 ## Heppoko
 
-**Heppoko** is a former member of the Alvida Pirates along with his brothers Peppoko and Poppoko.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Heppoko.png" title="Heppoko" alt="Heppoko" width="150" /> | **Heppoko** is a former member of the Alvida Pirates along with his brothers Peppoko and Poppoko. |
 
 ### Base stats:
 
@@ -210,7 +216,9 @@
 
 ## Peppoko
 
-**Peppoko** is a former member of the Alvida Pirates along with his brothers Heppoko and Poppoko.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Peppoko.png" title="Peppoko" alt="Peppoko" width="150" /> | **Peppoko** is a former member of the Alvida Pirates along with his brothers Heppoko and Poppoko. |
 
 ### Base stats:
 
@@ -236,7 +244,9 @@
 
 ## Helmeppo
 
-**Helmeppo** is the son of former Marine Captain Morgan. He currently works under Vice Admiral Garp alongside Koby.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Helmeppo.png" title="Helmeppo" alt="Helmeppo" width="150" /> | **Helmeppo** is the son of former Marine Captain Morgan. He currently works under Vice Admiral Garp alongside Koby. |
 
 ### Base stats:
 
@@ -269,7 +279,9 @@
 
 ## Rokkaku
 
-**Rokkaku** is a former subordinate of Captain Morgan. He now serves under Commander Ripper.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Rokkaku.png" title="Rokkaku" alt="Rokkaku" width="150" /> | **Rokkaku** is a former subordinate of Captain Morgan. He now serves under Commander Ripper. |
 
 ### Base stats:
 
@@ -295,7 +307,9 @@
 
 ## Ukkari
 
-**Ukkari** is a former subordinate of Captain Morgan. He now serves under Commander Ripper.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Ukkari.png" title="Ukkari" alt="Ukkari" width="150" /> | **Ukkari** is a former subordinate of Captain Morgan. He now serves under Commander Ripper. |
 
 ### Base stats:
 
@@ -321,7 +335,9 @@
 
 ## Zoro (East Blue)
 
-**Roronoa Zoro** is the combatant of the Straw Hat Pirates and a former bounty hunter. He uses a unique sword technique known as Santoryu. His dream is to become the world's greatest swordsman.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Zoro%20(East%20Blue).png" title="Zoro (East Blue)" alt="Zoro (East Blue)" width="150" /> | **Roronoa Zoro** is the combatant of the Straw Hat Pirates and a former bounty hunter. He uses a unique sword technique known as Santoryu. His dream is to become the world's greatest swordsman. |
 
 ### Base stats:
 
@@ -368,7 +384,9 @@
 
 ## Morgan
 
-**Morgan** is a former Marine captain who presided over the Marine base in Shells Town. He is currently considered a criminal.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Morgan.png" title="Morgan" alt="Morgan" width="150" /> | **Morgan** is a former Marine captain who presided over the Marine base in Shells Town. He is currently considered a criminal. |
 
 ### Base stats:
 
@@ -401,7 +419,9 @@
 
 ## Ripper
 
-**Ripper** is a former subordinate of Captain Morgan. He now commands the Marine base in Shells Town.
+| Image | Description |
+| :---: | ----------- |
+| <img src="../raw/master/public/images/characters/Ripper.png" title="Ripper" alt="Ripper" width="150" /> | **Ripper** is a former subordinate of Captain Morgan. He now commands the Marine base in Shells Town. |
 
 ### Base stats:
 
